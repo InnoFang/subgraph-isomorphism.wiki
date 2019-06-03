@@ -26,7 +26,8 @@ GraphReader reader = new GraphReader();
 try {
     List<Graph> sourceGraphs = graphReader.read(sourceGraphFilePath);
     List<Graph> targetGraphs = graphReader.read(targetGraphFilePath);        
-    ...
+    
+    // the following code ...
 } catch (IOException e) {
     e.printStackTrace();
 }
