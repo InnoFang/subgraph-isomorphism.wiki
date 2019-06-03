@@ -22,7 +22,12 @@ And the usage of strategy are as follow:
 
 ```
 // specify the graph reading strategy
-GraphReader reader = new GraphReader();
-reader.setDataSetStrategy(new CustomDataSet());
-...
+GraphReader reader = new GraphReader(); 
+try {
+    List<Graph> sourceGraphs = graphReader.read(sourceGraphFilePath);
+    List<Graph> targetGraph = graphReader.read(targetGraphFilePath);        
+    ...
+} catch (IOException e) {
+    e.printStackTrace();
+}
 ```
