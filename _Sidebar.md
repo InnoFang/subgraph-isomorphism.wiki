@@ -1,4 +1,4 @@
-## [Installation]()
+## [Installation](https://github.com/InnoFang/subgraph-isomorphism/wiki/Installation)
 ## Usage
 ### Basic
  + [Graph reading strategy]()
