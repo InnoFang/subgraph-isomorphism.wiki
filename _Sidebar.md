@@ -2,7 +2,7 @@
 ## Usage
 ### Basic
  + [Graph reading strategy](https://github.com/InnoFang/subgraph-isomorphism/wiki/Graph-reading-strategy)
- + [Choosing the matching algorithm]()
+ + [Choosing the algorithm state](https://github.com/InnoFang/subgraph-isomorphism/wiki/Choosing-the-algorithm-state)
  + [Finding the matching between two graphs]() 
  + [Using MatchHelper]()
 ### [MapReduce](https://github.com/InnoFang/subgraph-isomorphism/tree/master/mapreduce)
