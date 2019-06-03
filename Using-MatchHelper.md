@@ -9,8 +9,9 @@ try {
         targetGraphPath,
         sourceGraphPath,
         UllmannState.class,
-        new GraphDBDataSet(),    // source graph reading strategy
         new GraphDBDataSet(),    // target graph reading strategy
+        // If two graph have the same read strategy, the follow one parameter can be omit.
+        new GraphDBDataSet(),    // source graph reading strategy
         mapping -> {
             System.out.println(mapping.toString());
             return false;
