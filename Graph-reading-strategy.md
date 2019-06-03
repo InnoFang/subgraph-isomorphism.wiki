@@ -25,7 +25,7 @@ And the usage of strategy are as follow:
 GraphReader reader = new GraphReader(); 
 try {
     List<Graph> sourceGraphs = graphReader.read(sourceGraphFilePath);
-    List<Graph> targetGraph = graphReader.read(targetGraphFilePath);        
+    List<Graph> targetGraphs = graphReader.read(targetGraphFilePath);        
     ...
 } catch (IOException e) {
     e.printStackTrace();
